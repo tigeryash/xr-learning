@@ -7,8 +7,8 @@ const store = createXRStore()
 
 
 function App() {
-  const [red, setRed] = useState(false)
-    const [bool, setBool] = useState(false)
+  // const [red, setRed] = useState(false)
+  const [bool, setBool] = useState(false)
 
 
   return (
@@ -23,13 +23,13 @@ function App() {
               style={{ backgroundColor: bool ? 'red' : 'green', padding: '1rem 2rem' }}
               onClick={() => setBool((b) => !b)}
             >
- Hello World
+            Hello World
             </div>
           </XRDomOverlay>
-          <mesh pointerEventsType={{ deny: 'grab' }} onClick={() => setRed(!red)} position={[0, 1, -1]}>
+          {/* <mesh pointerEventsType={{ deny: 'grab' }} onClick={() => setRed(!red)} position={[0, 1, -1]}>
             <boxGeometry />
             <meshBasicMaterial color={red ? 'red' : 'blue'} />
-          </mesh>
+          </mesh> */}
         </XR>
       </Canvas>
     </>
